@@ -12,36 +12,40 @@ header{background:#073b63;color:white;padding:22px;text-align:center}
 header h1{margin:0;font-size:27px}
 nav{background:#062c49;padding:15px;text-align:center}
 nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
-.hero{padding:75px 20px;text-align:center;background:linear-gradient(135deg,#0879b9,#06345c);color:white}
-.hero h2{font-size:35px}
+.hero{padding:65px 20px;text-align:center;background:linear-gradient(135deg,#0879b9,#06345c);color:white}
+.hero h2{font-size:34px;margin:0 0 12px}
 .hero p{font-size:18px}
-.btn{display:inline-block;background:#ffbd35;color:#142b3b;padding:13px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin:10px}
+.btn{display:inline-block;background:#ffbd35;color:#142b3b;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:7px}
+.whatsapp{background:#20bd62;color:white}
 section{padding:40px 20px;text-align:center}
 .services{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
-.service{background:white;padding:25px;border-radius:12px;width:240px;box-shadow:0 3px 12px #ccd6df}
+.service{background:white;padding:22px;border-radius:12px;width:220px;box-shadow:0 3px 12px #ccd6df}
 .service h3{color:#0879b9}
+form{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px;box-shadow:0 3px 12px #ccd6df}
+input,select,textarea{width:100%;padding:13px;margin:9px 0;border:1px solid #bbb;border-radius:7px;font-size:16px}
+button{background:#0879b9;color:white;padding:14px;border:0;border-radius:8px;width:100%;font-size:17px;font-weight:bold;cursor:pointer}
 footer{background:#062c49;color:white;text-align:center;padding:25px}
 </style>
 </head>
 <body>
 
 <header>
-<h1>❄️ CHAPILAKANDA COOLING SYSTEM</h1>
-<p>আপনার বিশ্বস্ত AC সার্ভিসিং সেন্টার</p>
+<h1>CHAPILAKANDA COOLING SYSTEM</h1>
+<p>আপনার AC সার্ভিসিং ও মেরামতের বিশ্বস্ত প্রতিষ্ঠান</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
+<a href="#home">হোম</a>
+<a href="#services">সার্ভিস</a>
+<a href="#booking">বুকিং</a>
+<a href="#contact">যোগাযোগ</a>
 </nav>
 
 <div class="hero" id="home">
-<h2>Welcome to Our Cooling System</h2>
-<p>AC Servicing | AC Repairing | AC Installation</p>
-<p>আপনার এসির যত্নে আমরা আছি আপনার পাশে।</p>
-<a class="btn" href="#services">Our Services</a>
-<a class="btn" href="#contact">Contact Us</a>
+<h2>AC Servicing & Repairing</h2>
+<p>এসি সার্ভিসিং, মেরামত, ইনস্টলেশন ও গ্যাস চার্জিং করা হয়।</p>
+<a class="btn" href="tel:+8801930276640">📞 Call Now</a>
+<a class="btn whatsapp" href="https://wa.me/8801851110095" target="_blank">WhatsApp করুন</a>
 </div>
 
 <section id="services">
@@ -53,29 +57,61 @@ footer{background:#062c49;color:white;text-align:center;padding:25px}
 </div>
 <div class="service">
 <h3>🔧 AC Repairing</h3>
-<p>এসি সমস্যা নির্ণয় ও মেরামত।</p>
+<p>এসি নষ্ট হলে মেরামত করা হয়।</p>
 </div>
 <div class="service">
 <h3>🏠 AC Installation</h3>
 <p>নতুন এসি স্থাপন ও খুলে দেওয়া।</p>
 </div>
 <div class="service">
-<h3>⚙️ AC Gas Charging</h3>
-<p>এসি গ্যাস পরীক্ষা ও রিফিল।</p>
+<h3>⚙️ Gas Charging</h3>
+<p>এসি গ্যাস পরীক্ষা ও চার্জিং।</p>
 </div>
 </div>
+</section>
+
+<section id="booking">
+<h2>অনলাইন সার্ভিস বুকিং</h2>
+<p>নিচের ফর্ম পূরণ করে WhatsApp-এ বুকিং পাঠান।</p>
+<form onsubmit="sendBooking(event)">
+<input id="name" type="text" placeholder="আপনার নাম" required>
+<input id="phone" type="tel" placeholder="মোবাইল নম্বর" required>
+<select id="service" required>
+<option value="">সার্ভিস নির্বাচন করুন</option>
+<option>AC Servicing</option>
+<option>AC Repairing</option>
+<option>AC Installation</option>
+<option>Gas Charging</option>
+</select>
+<textarea id="address" placeholder="আপনার ঠিকানা লিখুন" required></textarea>
+<button type="submit">WhatsApp-এ বুকিং পাঠান</button>
+</form>
 </section>
 
 <section id="contact">
 <h2>যোগাযোগ করুন</h2>
-<p>Chapilakanda Cooling System</p>
-<p>আপনার ফোন নম্বর এখানে যুক্ত করুন</p>
+<p>Call: 01930276640</p>
+<p>WhatsApp: 01851110095</p>
+<a class="btn" href="tel:+8801930276640">এখনই কল করুন</a>
+<a class="btn whatsapp" href="https://wa.me/8801851110095" target="_blank">WhatsApp</a>
 </section>
 
 <footer>
-<p>© 2026 Chapilakanda Cooling System</p>
-<p>All Rights Reserved</p>
+<p>© 2026 CHAPILAKANDA COOLING SYSTEM</p>
+<p>ধন্যবাদ আমাদের সাথে থাকার জন্য।</p>
 </footer>
+
+<script>
+function sendBooking(event){
+event.preventDefault();
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let service=document.getElementById("service").value;
+let address=document.getElementById("address").value;
+let message="নতুন AC সার্ভিস বুকিং:%0Aনাম: "+encodeURIComponent(name)+"%0Aমোবাইল: "+encodeURIComponent(phone)+"%0Aসার্ভিস: "+encodeURIComponent(service)+"%0Aঠিকানা: "+encodeURIComponent(address);
+window.open("https://wa.me/8801851110095?text="+message,"_blank");
+}
+</script>
 
 </body>
 </html>
